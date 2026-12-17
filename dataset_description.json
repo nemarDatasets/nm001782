@@ -1,0 +1,24 @@
+{
+  "Name": "Electroencephalogram-based Decoding Cognitive States usingConvolutional Neural Network and Likelihood Ratio Based Score Fusion",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Raheel Zafar"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.4751320.v2"
+  ],
+  "Version": "1.0.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.4751320.v2",
+      "URL": "https://doi.org/10.6084/m9.figshare.4751320.v2",
+      "Version": "2"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release.",
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
