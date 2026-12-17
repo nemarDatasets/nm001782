@@ -1,0 +1,66 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Raheel Zafar": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.4751320.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001782",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001782",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Electroencephalogram-based Decoding Cognitive States usingConvolutional Neural Network and Likelihood Ratio Based Score Fusion",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "670 MB (10 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted conversion of a publicly released EEG dataset originally deposited on figshare, associated with work on decoding cognitive states using convolutional neural networks and likelihood ratio based score fusion. It contains resting-state EEG recordings from 4 participants, totaling approximately 1.46 hours of data.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "cognitive states"
+    },
+    {
+      "term": "decoding"
+    },
+    {
+      "term": "convolutional neural network"
+    },
+    {
+      "term": "score fusion"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "afd9933ed0ecf4e9900e5c78aef7981ba78c7c04fe741f84952e84c581e2eb59"
+}
