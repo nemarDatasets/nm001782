@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-16T10:30:01+00:00",
-  "dataset_id": "10.6084_m9.figshare.4751320.v2.claim-dfv2-1",
+  "generated_at": "2026-12-17T14:56:02+00:00",
+  "dataset_id": "nm001782",
   "dataset_title": "Electroencephalogram-based Decoding Cognitive States usingConvolutional Neural Network and Likelihood Ratio Based Score Fusion",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261216T102939Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T145557Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "817902279fde476d",
+      "cache_root": "37a7b1103834d0a4",
       "complete": true
     },
-    "generated_at": "2026-12-16T10:29:39+00:00",
-    "invocation_id": "a8c302963ae14b1f93cdb4a7c6c1a782",
+    "generated_at": "2026-12-17T14:55:57+00:00",
+    "invocation_id": "0ef081bbb8ca44bc9195c9cce22a8021",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002688467502593994,
-        "overview": 0.0008287876844406128,
-        "data_volume": 0.002015739679336548,
-        "study_overview": 0.3198756128549576,
-        "sensor3d": 0.00012575089931488037,
-        "events": 0.0050725191831588745,
-        "evoked": 2.7120113372802734e-06,
-        "decoding": 1.773238182067871e-06,
-        "drop_grid": 1.9669532775878906e-06,
-        "encoding": 1.7583370208740234e-06,
-        "connectivity": 1.5795230865478516e-06,
-        "config": 0.005143702030181885,
-        "runtime": 0.0001252591609954834
+        "verdict": 0.0001866668462753296,
+        "overview": 0.0005483627319335938,
+        "data_volume": 0.0013045817613601685,
+        "study_overview": 0.2701265513896942,
+        "sensor3d": 0.00014127790927886963,
+        "events": 0.0054297298192977905,
+        "evoked": 3.5315752029418945e-06,
+        "decoding": 2.3692846298217773e-06,
+        "drop_grid": 2.086162567138672e-06,
+        "encoding": 2.130866050720215e-06,
+        "connectivity": 2.3096799850463867e-06,
+        "config": 0.0053947120904922485,
+        "runtime": 0.0001160353422164917
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-16T10:29:39+00:00",
+      "recorded_at": "2026-12-17T14:55:57+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 11.775182783603668,
-      "accounted_s": 11.666072979569435,
-      "overhead_s": 0.1091098040342331,
+      "total_s": 0.6134134382009506,
+      "accounted_s": 0.506380632519722,
+      "overhead_s": 0.10703280568122864,
       "phases": {
-        "events loading (Study.run)": 9.459762826561928,
-        "events url map": 1.8062413334846497,
-        "figures build": 0.0032267868518829346,
-        "verdict": 0.0004918426275253296,
-        "report + figures": 0.3963501900434494
+        "events loading (Study.run)": 0.156765878200531,
+        "events url map": 0.003894507884979248,
+        "figures build": 0.0015773773193359375,
+        "verdict": 0.00020791590213775635,
+        "report + figures": 0.34393495321273804
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T102939Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T145557Z_validation.single.html"
   },
   "failures": []
 }
