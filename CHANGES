@@ -1,3 +1,7 @@
-1.0.0 2026-12-19
+1.0.1	2026-12-21
+  - Update BrainVision .vhdr and .vmrk DataFile/MarkerFile references to match task-visual companion filenames.
+  - Expand README.md with source attribution, visual event-related paradigm, acquisition parameters, marker file documentation, and directory layout.
+  - Add official CC-BY-4.0 LICENSE file and update dataset_description.json references, acknowledgments, and ethics approval.
+1.0.0	2026-12-19
   - Initial BIDS conversion from 10.6084/m9.figshare.4751320.v2.
   - Relabeled task-rest to task-visual per Figshare 4751320.v2.

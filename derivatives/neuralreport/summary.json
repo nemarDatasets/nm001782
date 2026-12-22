@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T15:17:32+00:00",
+  "generated_at": "2026-12-22T00:33:12+00:00",
   "dataset_id": "nm001782",
   "dataset_title": "Electroencephalogram-based Decoding Cognitive States usingConvolutional Neural Network and Likelihood Ratio Based Score Fusion",
   "modality": "eeg",
@@ -205,14 +205,14 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T151709Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261222T003202Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_description": "3 participants, fast iteration",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "0f24c14a476605c4",
+      "cache_root": "71393d8666e089cc",
       "complete": true
     },
-    "generated_at": "2026-12-17T15:17:09+00:00",
-    "invocation_id": "b650355a75734afe9ef9877caff5b7ad",
+    "generated_at": "2026-12-22T00:32:02+00:00",
+    "invocation_id": "de29378950e447458a5596e6c025361f",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003002239391207695,
-        "overview": 0.0008623809553682804,
-        "data_volume": 0.0017559989355504513,
-        "study_overview": 8.353509257081896,
-        "sensor3d": 0.0001777559518814087,
-        "events": 0.005799271631985903,
-        "evoked": 3.572087734937668e-06,
-        "decoding": 2.2849999368190765e-06,
-        "drop_grid": 2.194661647081375e-06,
-        "encoding": 2.2542662918567657e-06,
-        "connectivity": 2.5439076125621796e-06,
-        "config": 0.1693081851117313,
-        "runtime": 0.00013315491378307343
+        "verdict": 0.0004014819860458374,
+        "overview": 0.0012215673923492432,
+        "data_volume": 0.003443807363510132,
+        "study_overview": 7.664361655712128,
+        "sensor3d": 0.00023612380027770996,
+        "events": 0.006831228733062744,
+        "evoked": 3.4421682357788086e-06,
+        "decoding": 2.0563602447509766e-06,
+        "drop_grid": 1.862645149230957e-06,
+        "encoding": 1.8328428268432617e-06,
+        "connectivity": 2.3692846298217773e-06,
+        "config": 0.16822397708892822,
+        "runtime": 0.0001423656940460205
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-17T15:17:09+00:00",
+      "recorded_at": "2026-12-22T00:32:02+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 17.438164985738695,
-      "accounted_s": 9.330232028849423,
-      "overhead_s": 8.107932956889272,
+      "total_s": 28.47859950363636,
+      "accounted_s": 27.131297931075096,
+      "overhead_s": 1.347301572561264,
       "phases": {
-        "events loading (Study.run)": 0.21115740202367306,
-        "events url map": 0.00893936213105917,
-        "figures build": 0.0029760636389255524,
-        "verdict": 0.0003109700046479702,
-        "report + figures": 9.106848231051117
+        "events loading (Study.run)": 7.994546964764595,
+        "events url map": 0.008227765560150146,
+        "figures build": 0.0034897178411483765,
+        "verdict": 0.00028651952743530273,
+        "report + figures": 19.124746963381767
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T151709Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261222T003202Z_validation.single.html"
   },
   "failures": []
 }

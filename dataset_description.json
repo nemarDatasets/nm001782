@@ -7,9 +7,10 @@
     "Raheel Zafar"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.4751320.v2"
+    "https://doi.org/10.6084/m9.figshare.4751320.v2",
+    "https://doi.org/10.1371/journal.pone.0178410"
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.4751320.v2",
@@ -17,8 +18,8 @@
       "Version": "2"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release.",
+  "HowToAcknowledge": "Please cite the original Figshare data release (doi:10.6084/m9.figshare.4751320.v2) and Zafar R, Dass SC, Malik AS (2017) Electroencephalogram-based decoding cognitive states using convolutional neural network and likelihood ratio based score fusion, PLOS ONE 12(5): e0178410 (doi:10.1371/journal.pone.0178410).",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "All participants submitted the written consent form before the start of the experiment. The study protocol was approved by the Universiti Teknologi PETRONAS (UTP) ethics committee under UTP Reg. No: 13\u201310 and the EEG data was recorded at UTP. (Zafar et al., 2017, doi:10.1371/journal.pone.0178410)"
   ]
 }
