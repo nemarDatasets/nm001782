@@ -2,21 +2,23 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Electroencephalogram-based Decoding Cognitive States usingConvolutional Neural Network and Likelihood Ratio Based Score Fusion",
-  "description": "A BIDS-formatted EEG dataset of visual-task recordings from 4 participants (about 1.46 hours in total), converted from a public figshare release. It was originally collected to support decoding of cognitive states from EEG with convolutional neural networks and likelihood-ratio-based score fusion.",
+  "description": "A BIDS conversion of a public EEG dataset recorded at Universiti Teknologi PETRONAS during a visual cognitive-state decoding task. It contains continuous 128-channel EGI HydroCel EEG recordings from four participants, sampled at 250 Hz, who viewed object and non-object visual stimuli. The data supports decoding of cognitive states with convolutional neural networks and likelihood-ratio score fusion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Raheel Zafar": {}
+    "Raheel Zafar": {
+      "orcid": "0000-0002-7486-4149"
+    }
   },
   "keywords": [
     {
       "term": "EEG"
     },
     {
-      "term": "cognitive states"
+      "term": "cognitive state decoding"
     },
     {
-      "term": "visual task"
+      "term": "visual stimuli"
     },
     {
       "term": "convolutional neural network"
@@ -25,7 +27,9 @@
       "term": "score fusion"
     },
     {
-      "term": "decoding"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -42,6 +46,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001782",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0178410",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -63,5 +72,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bf9d2f1461921f3fef087e8bba8f30615a9187424e5d5af85608a32b5fc7cefc"
+  "methods_description": "Continuous scalp EEG was recorded with a 128-channel EGI HydroCel sensor net plus auxiliary channels (134 total) at 250 Hz during a visual task with object and non-object stimuli. Recordings were exported to BrainVision format with pybv. The upstream release has no embedded stimulus triggers.",
+  "source_hash": "81c75876009dc63267b5211cddbad6779491a9767d24bd2f167f93b36025ab40"
 }
