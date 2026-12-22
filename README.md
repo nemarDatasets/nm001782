@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001782-blue)](https://doi.org/10.82901/nemar.nm001782)
+
 # Electroencephalogram-based Decoding Cognitive States usingConvolutional Neural Network and Likelihood Ratio Based Score Fusion
 
 BIDS conversion of the public Figshare release (`doi:10.6084/m9.figshare.4751320.v2`, EEG, `task-visual`) associated with Zafar, Dass, and Malik (2017), *Electroencephalogram-based decoding cognitive states using convolutional neural network and likelihood ratio based score fusion*, PLOS ONE 12(5): e0178410 (`doi:10.1371/journal.pone.0178410`). License: `CC-BY-4.0`. *(Note: the heading above reproduces the verbatim upstream Figshare v2 dataset title string, including `usingConvolutional`.)*
